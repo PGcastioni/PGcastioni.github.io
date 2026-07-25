@@ -43,6 +43,8 @@ _______
 #### Talks (equal titles do not imply identical presentations)
 
 ##### 2026
+- **Complenet, International Conference on Complex Networks** (Zaragoza, Spain) <br>
+Title: _Lifetime patterns of reinfections: epidemic cohorts as traveling waves_
 - **CS3 Conference** (Sevilla, Spain) <br>
 Title: _Lifetime patterns of reinfections: epidemic cohorts as traveling waves_
 
