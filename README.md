@@ -20,6 +20,9 @@ ______
 
 #### Publications
 
+- **Life-time patterns of reinfections: epidemic cohorts as traveling waves** <br>
+Piergiorgio Castioni, Chiara Poletto, Alex Arenas <br>
+[preprint](https://arxiv.org/abs/2609.33466) (2026)
 - **The spread of the Delta variant in Catalonia during summer 2021: Modelling and interpretation** <br>
 Benjamin Steinegger, Giulio Burgio, Piergiorgio Castioni, Clara Granell, Alex Arenas <br>
 [Journal of Infection and Public Health](https://www.sciencedirect.com/science/article/pii/S1876034125001200) (2025)
