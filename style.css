@@ -1,0 +1,95 @@
+/* Change these values to customize the entire website. */
+:root {
+    --background: #fff;
+    --text: #252a2e;
+    --muted: #59636b;
+    --accent: #245c83;
+    --accent-light: #f3f7fa;
+    --border: #d7dfe4;
+    --max-width: 820px;
+    --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 66px 28px 36px;
+    background: var(--background);
+    color: var(--text);
+    font: 16px/1.65 var(--font);
+    overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+h1, h2, h3, h4, p { margin: 0; }
+.site-header { padding-bottom: 28px; border-bottom: 1px solid var(--border); }
+h1 { font-size: clamp(30px, 5vw, 43px); font-weight: 650; letter-spacing: -0.035em; line-height: 1.2; }
+.degree { font-size: .56em; font-weight: 400; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
+.position { font-size: 19px; margin-top: 12px; }
+.affiliation { color: var(--muted); margin-top: 3px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 5px 22px; margin-top: 18px; font-size: 15px; }
+.about { padding: 27px 0 24px; }
+.about h2 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+.about p, .section-content > p { max-width: 72ch; }
+.section { border-top: 1px solid var(--border); }
+.section:last-child { border-bottom: 1px solid var(--border); }
+summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    color: var(--text);
+}
+summary::-webkit-details-marker { display: none; }
+summary::marker { content: ""; }
+/* Draw a plus/minus using CSS, so the icon does not add spoken text. */
+summary::after {
+    content: "";
+    width: 15px;
+    height: 15px;
+    flex: 0 0 15px;
+    background: linear-gradient(currentColor, currentColor) center / 15px 1.5px no-repeat,
+                linear-gradient(currentColor, currentColor) center / 1.5px 15px no-repeat;
+    color: var(--accent);
+}
+details[open] > summary::after { background-size: 15px 1.5px, 0 0; }
+.section > summary { padding: 17px 0; }
+.section > summary h2 { font-size: 21px; font-weight: 600; line-height: 1.35; }
+summary:hover { color: var(--accent); }
+.section-content { padding: 0 0 24px 16px; }
+.section-content > p + p { margin-top: 12px; }
+.year { color: var(--muted); font-size: 15px; font-weight: 650; margin: 22px 0 9px; }
+.year:first-child { margin-top: 0; }
+.publication { margin-bottom: 17px; }
+.publication:last-child { margin-bottom: 0; }
+.publication h4 { font-size: 16px; line-height: 1.5; font-weight: 600; }
+.authors, .journal { font-size: 14px; margin-top: 3px; }
+.authors strong { font-weight: 650; }
+.journal { color: var(--muted); font-style: italic; }
+.note { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+.year-section { border-bottom: 1px solid var(--border); }
+.year-section:last-child { border-bottom: 0; }
+.year-section > summary { padding: 10px 12px; background: var(--accent-light); }
+.year-section > summary h3 { font-size: 16px; font-weight: 600; }
+.year-section > summary::after { width: 12px; height: 12px; flex-basis: 12px; background-size: 12px 1.5px, 1.5px 12px; }
+.year-section[open] > summary::after { background-size: 12px 1.5px, 0 0; }
+.events { margin: 0; padding: 0; list-style: none; }
+.year-section .events { padding: 14px 12px 4px; }
+.events li { margin-bottom: 17px; }
+.events li:last-child { margin-bottom: 0; }
+.year-section .events li:last-child { margin-bottom: 12px; }
+.events strong { font-weight: 600; }
+.events p { margin-top: 3px; font-style: italic; }
+.location { color: var(--muted); font-size: 14px; }
+.events .award { color: var(--accent); font-style: normal; font-size: 14px; font-weight: 600; }
+footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+@media (max-width: 600px) {
+    body { padding: 34px 20px 25px; }
+    .section-content { padding-left: 5px; }
+    .contact-links { gap: 8px 17px; }
+    .section > summary h2 { font-size: 20px; }
+}
